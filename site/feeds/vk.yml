@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-11-25 04:59">
+<yml_catalog date="2026-12-04 18:57">
   <shop>
     <name>Leotards by Nelli</name>
     <company>Leotards by Nelli</company>
@@ -1495,6 +1495,25 @@
 Обхват бёдер: 70-80 см
 Дуга тела: 123-133 см
 Подробности в исходном объявлении: https://t.me/nelli_leotards/14/5859</description>
+      </offer>
+      <offer id="artnelli-5917" available="true">
+        <url>https://artnelli.com/telegram/?product=5917</url>
+        <price>32000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://artnelli.com/feeds/vk-images/5b0d0b60e316ab5e459fe1c4.jpg</picture>
+        <picture>https://artnelli.com/feeds/vk-images/91bc548c27cf1858dc6e1414.jpg</picture>
+        <picture>https://artnelli.com/feeds/vk-images/cd2443adb5624e4be40c08f0.jpg</picture>
+        <picture>https://artnelli.com/feeds/vk-images/c09c37831a1c46cad117a6c3.jpg</picture>
+        <picture>https://artnelli.com/feeds/vk-images/ed879184f5d1b59a5450f60f.jpg</picture>
+        <picture>https://artnelli.com/feeds/vk-images/972b87ef7e049da9d5cf4cf5.jpg</picture>
+        <name>Б/у — Зелёное яблоко</name>
+        <vendor>Leotards by Nelli</vendor>
+        <description>Зелёное яблоко
+Купальники б/у
+Рост: 105-125 см
+Дуга тела: 102-112 см
+Подробности в исходном объявлении: https://t.me/nelli_leotards/1864/5917</description>
       </offer>
     </offers>
   </shop>
