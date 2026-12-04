@@ -5379,6 +5379,74 @@
       "fingerprint": "8574cc4af2e19251ec04fe9dd3d42652f661b481f632d335696a86f7a792732a",
       "status": "ready_for_template",
       "blockers": []
+    },
+    {
+      "id": "artnelli-tg-5917-sale",
+      "sourceId": 5917,
+      "sourceDate": "2026-12-04",
+      "fields": {
+        "name": "Зелёное яблоко",
+        "type": "leotard",
+        "condition": "used",
+        "offerKind": "sale",
+        "description": "🍏 Продаётся б/у купальник для художественной гимнастики «Зелёное яблоко». В идеальном состоянии.\n\nРост — 105–125 см\nОбхват груди — 54–64 см\nОбхват талии — 48–56 см\nОбхват бёдер — 54–64 см\nДуга тела — 102–112 см\n\nСтоимость — 32 000 ₽\n\n📍 Купальник находится в мастерской в Тюмени.\n\nПо всем вопросам обращайтесь к Нелли.\n📞 +7 961 206-47-82",
+        "height": "105-125",
+        "specs": {
+          "chest": "",
+          "waist": "",
+          "hips": "",
+          "girth": "102-112"
+        },
+        "price": {
+          "mode": "fixed",
+          "amount": 32000,
+          "currency": "RUB"
+        },
+        "photos": [
+          {
+            "url": "https://artnelli.com/assets/catalog/telegram-5917-01.jpg",
+            "sha256": "ced1dc031c233d2d7cfa14d6776db176c40588a5393f7014c9a43d4ccc2205db"
+          },
+          {
+            "url": "https://artnelli.com/assets/catalog/telegram-5917-02.jpg",
+            "sha256": "70be13f990e258eb27d1783954723203d40ef43c4aa560b0a40921ba18bc024a"
+          },
+          {
+            "url": "https://artnelli.com/assets/catalog/telegram-5917-03.jpg",
+            "sha256": "e2d90e87aa9ddf66502b6bb657c2fa7f70e4b5e777516539b06fe47cbcd83930"
+          },
+          {
+            "url": "https://artnelli.com/assets/catalog/telegram-5917-04.jpg",
+            "sha256": "90497316451867698d8296c20176af6c99a7c2a3d6f60dea8ec7ce2c80c389d9"
+          },
+          {
+            "url": "https://artnelli.com/assets/catalog/telegram-5917-05.jpg",
+            "sha256": "1b0165efeb44e224a88262205f9ef900242a42ace02dd01b8e28fca15234eb74"
+          },
+          {
+            "url": "https://artnelli.com/assets/catalog/telegram-5917-06.jpg",
+            "sha256": "c4f58f8f7145973f1bb37a3a0bb1cf2317f60145bb13aa3aba845e724e2a1434"
+          },
+          {
+            "url": "https://artnelli.com/assets/catalog/telegram-5917-07.jpg",
+            "sha256": "212c73ef3980de060e8fea4ac5aeaf2f26b2c2487b731f9e8568a8707f74ea3d"
+          }
+        ],
+        "telegram": "https://t.me/nelli_leotards/1864/5917",
+        "telegramTopicId": 1864,
+        "observedMessageIds": [
+          5917,
+          5918,
+          5919,
+          5920,
+          5921,
+          5922,
+          5923
+        ]
+      },
+      "fingerprint": "9d85c268a2f57489fbbef0be1c6c1aab3193381a57d915823d20a8d02fcb6de1",
+      "status": "ready_for_template",
+      "blockers": []
     }
   ],
   "removals": [
@@ -6284,6 +6352,30 @@
     },
     {
       "sourceId": 5884,
+      "reason": "confirmed_by_shared_catalogue_publisher"
+    },
+    {
+      "sourceId": 5918,
+      "reason": "confirmed_by_shared_catalogue_publisher"
+    },
+    {
+      "sourceId": 5919,
+      "reason": "confirmed_by_shared_catalogue_publisher"
+    },
+    {
+      "sourceId": 5920,
+      "reason": "confirmed_by_shared_catalogue_publisher"
+    },
+    {
+      "sourceId": 5921,
+      "reason": "confirmed_by_shared_catalogue_publisher"
+    },
+    {
+      "sourceId": 5922,
+      "reason": "confirmed_by_shared_catalogue_publisher"
+    },
+    {
+      "sourceId": 5923,
       "reason": "confirmed_by_shared_catalogue_publisher"
     }
   ]
