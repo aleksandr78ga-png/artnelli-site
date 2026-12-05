@@ -4476,84 +4476,6 @@
       ]
     },
     {
-      "id": "artnelli-tg-5549-sale",
-      "sourceId": 5549,
-      "sourceDate": "2026-08-16",
-      "fields": {
-        "name": "Серебряные Лучи",
-        "type": "leotard",
-        "condition": "new",
-        "offerKind": "sale",
-        "description": "Продается ❤️\n 🌟 Новый 🌟 Купальник для Художественной Гимнастики «Серебряные Лучи»\nРост 145-160 см\nОГ 72-82 см\nОТ 59-65 см\nОБ 76-84 см\nДуга тела 128-137 см\nСтоимость 79.900 рублей\n_______________________________________⠀\nSale ❤️\n 🌟 New 🌟 Leotard for rhythmic gymnastics “Silver Rays”\nFor height 145-160 cm\nChest 72-82 cm\nWaist 59-65 cm\nHips 76-84 cm\nGirth about 128-137 cm\nPrice 1.100 $",
-        "height": "145-160",
-        "specs": {
-          "chest": "72-82",
-          "waist": "59-65",
-          "hips": "76-84",
-          "girth": "128-137"
-        },
-        "price": {
-          "mode": "fixed",
-          "amount": 79900,
-          "currency": "RUB"
-        },
-        "photos": [
-          {
-            "url": "https://artnelli.com/assets/catalog/telegram-5549-01.jpg",
-            "sha256": "48b9df7767169fc5ae6effed687049c20d3c7ce684108231803f603564385042"
-          },
-          {
-            "url": "https://artnelli.com/assets/catalog/telegram-5549-02.jpg",
-            "sha256": "75573a21d396c15a8953b53340e27de85cd9743ba46f95a39e67fd609dbc60a3"
-          },
-          {
-            "url": "https://artnelli.com/assets/catalog/telegram-5549-03.jpg",
-            "sha256": "415b984b2a9592b5dbceb360484056d7aba85b8e8e8aea97af873593a7aaecf7"
-          },
-          {
-            "url": "https://artnelli.com/assets/catalog/telegram-5549-04.jpg",
-            "sha256": "0650efa8c8395d9fdf5c1bcb1f045b86fa79c0f7f28ab2fe26bfde4cd20cc62c"
-          },
-          {
-            "url": "https://artnelli.com/assets/catalog/telegram-5549-05.jpg",
-            "sha256": "d10c2fe546f54fb514b40a545791ae193f630bc28d82cce5efaf0f66e50fe5d3"
-          },
-          {
-            "url": "https://artnelli.com/assets/catalog/telegram-5549-06.jpg",
-            "sha256": "b145bd6f747092fe62a2f15243d98db84a3ec26cfb0bdc0473d7b2c116d549be"
-          },
-          {
-            "url": "https://artnelli.com/assets/catalog/telegram-5549-07.jpg",
-            "sha256": "5ffe7d846bf74cc8633da9685a55f588b0fa3ccba2649df7c3007cb35f38145b"
-          },
-          {
-            "url": "https://artnelli.com/assets/catalog/telegram-5549-08.jpg",
-            "sha256": "449dfaba55e9f824cc1ed5d334b26e64af07abe1f027b0867ba7c797e3d65099"
-          },
-          {
-            "url": "https://artnelli.com/assets/catalog/telegram-5549-09.jpg",
-            "sha256": "08af42da557fd089f2af00c1bb7927663d041eaf33c13c726f7b42c17d0ea138"
-          }
-        ],
-        "telegram": "https://t.me/nelli_leotards/5549",
-        "telegramTopicId": 5098,
-        "observedMessageIds": [
-          5549,
-          5550,
-          5551,
-          5552,
-          5553,
-          5554,
-          5555,
-          5556,
-          5557
-        ]
-      },
-      "fingerprint": "4c47afcd66103680e25c6952851c33e2b561f6c1e676facbf26deabe00b49c24",
-      "status": "ready_for_template",
-      "blockers": []
-    },
-    {
       "id": "artnelli-tg-5576-sale",
       "sourceId": 5576,
       "sourceDate": "2026-08-25",
@@ -5624,6 +5546,10 @@
     },
     {
       "sourceId": 5536,
+      "reason": "confirmed_by_shared_catalogue_publisher"
+    },
+    {
+      "sourceId": 5549,
       "reason": "confirmed_by_shared_catalogue_publisher"
     },
     {
