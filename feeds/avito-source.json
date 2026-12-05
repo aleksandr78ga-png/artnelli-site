@@ -2277,124 +2277,6 @@
       ]
     },
     {
-      "id": "artnelli-tg-3716-sale",
-      "sourceId": 3716,
-      "sourceDate": "2025-08-27",
-      "fields": {
-        "name": "Нежность",
-        "type": "leotard",
-        "condition": "used",
-        "offerKind": "sale",
-        "description": "Продается Б/у, работы нашей мастерской\nКупальник для художественной гимнастки\n«Нежность»\nРост 155-170 см\nОГ 78-85 см\nОТ 60-68см\nОБ 79-87 см\nДуга тела 138-148 см\n\nКупальник в Москве (Орехово-Зуево)\n\nПо всем вопросам обращайтесь\n+7 926 366-16-83 Оксана",
-        "height": "155-170",
-        "specs": {
-          "chest": "78-85",
-          "waist": "60-68",
-          "hips": "79-87",
-          "girth": "138-148"
-        },
-        "price": {
-          "mode": "on_request",
-          "amount": null,
-          "currency": null
-        },
-        "photos": [
-          {
-            "url": "https://artnelli.com/assets/catalog/242-photo_319-27-08-2025_17-03-25.webp",
-            "sha256": "3f498acd9fb2bcf8448db6c9c596d2cb4a582afb12c71f7667571d2b2a6a9caa"
-          },
-          {
-            "url": "https://artnelli.com/assets/catalog/243-photo_320-27-08-2025_17-03-25.webp",
-            "sha256": "b09c724b32b0bf26ff0ee8526894addba67da63f3c0c518b73865f0786e94c9c"
-          },
-          {
-            "url": "https://artnelli.com/assets/catalog/244-photo_321-27-08-2025_17-03-25.webp",
-            "sha256": "ad6fba7dec7ae9c37154306b502c74b914917e245ee6ea925dde91c2faa5cbd7"
-          },
-          {
-            "url": "https://artnelli.com/assets/catalog/245-photo_322-27-08-2025_17-03-25.webp",
-            "sha256": "1fd296bee5abd4b412dbff8eb87aa4188fb107c855269a86c09bd9a6c217debc"
-          },
-          {
-            "url": "https://artnelli.com/assets/catalog/246-photo_323-27-08-2025_17-03-25.webp",
-            "sha256": "de51046101966ef7b162ac7deb8652cb63ee93845b18d7b61c99b399ada1d573"
-          },
-          {
-            "url": "https://artnelli.com/assets/catalog/247-photo_324-27-08-2025_17-03-25.webp",
-            "sha256": "58091fbc873f501f7b292c03b9204e89b13e78ef64812ee4dfa4855371e2a753"
-          }
-        ],
-        "telegram": "https://t.me/nelli_leotards/3716",
-        "telegramTopicId": 1864,
-        "observedMessageIds": [
-          3716
-        ]
-      },
-      "fingerprint": "811e0ea59f31f63cdd7ed3349ff5d25df3d821ba69b0e7b4776118fd21257254",
-      "status": "needs_review",
-      "blockers": [
-        "on_request_format_not_verified"
-      ]
-    },
-    {
-      "id": "artnelli-tg-3759-sale",
-      "sourceId": 3759,
-      "sourceDate": "2025-08-30",
-      "fields": {
-        "name": "Сиреневый",
-        "type": "leotard",
-        "condition": "used",
-        "offerKind": "sale",
-        "description": "Продается Б/у, работы нашей мастерской\nКупальник для художественной гимнастки\n«Сиреневый»\nРост 165 см\nОГ 80 см\nОТ 65 см\nОБ 85 см\nДуга тела 142 см\nСтоимость 65.000 рублей\n\nКупальник в мастерской (Тюмень)\n\nПо всем вопросам обращайтесь\n+7 961 206 47 82 Нелли",
-        "height": "165",
-        "specs": {
-          "chest": "80",
-          "waist": "65",
-          "hips": "85",
-          "girth": "142"
-        },
-        "price": {
-          "mode": "fixed",
-          "amount": 65000,
-          "currency": "RUB"
-        },
-        "photos": [
-          {
-            "url": "https://artnelli.com/assets/catalog/telegram-3759-01-a3cb2cb25897.webp",
-            "sha256": "6edcbbeaf3a622ac9d474af9ddbdcaca4eec334f4e2ab707a52ad1924c1319e4"
-          },
-          {
-            "url": "https://artnelli.com/assets/catalog/telegram-3759-02-6bef2fd22eff.webp",
-            "sha256": "08e277832bb075f011a25784ea633a3e4c85f484a1a7f4f67e0bd3ac4fd22c1e"
-          },
-          {
-            "url": "https://artnelli.com/assets/catalog/telegram-3759-03-c0402d81865b.webp",
-            "sha256": "180bb1324ac1ba0a7241961481ea0de09e75b95a0481f71247b263fde71b16cd"
-          },
-          {
-            "url": "https://artnelli.com/assets/catalog/telegram-3759-04-8c483a137034.webp",
-            "sha256": "5fa881c77a3476d7bd8082b6ed11878ad68f74ac42ae410ad4eb785c580647d2"
-          },
-          {
-            "url": "https://artnelli.com/assets/catalog/telegram-3759-05-1f324b9c9d45.webp",
-            "sha256": "b60508e25e8468197f7d460b9eee734b4ca15774f38489da01eea026352d3faf"
-          },
-          {
-            "url": "https://artnelli.com/assets/catalog/telegram-3759-06-e75ff1d02f88.webp",
-            "sha256": "5c90a8b37cdb8042c0bbdf174b7c6b694c6c3477495ff0dfb0774fce79c32733"
-          }
-        ],
-        "telegram": "https://t.me/nelli_leotards/3759",
-        "telegramTopicId": 1864,
-        "observedMessageIds": [
-          3759
-        ]
-      },
-      "fingerprint": "4a11fe6f1b6f43b93c3f1942efb074bad5fccdb510152c8124c9c5bef37aaa91",
-      "status": "ready_for_template",
-      "blockers": []
-    },
-    {
       "id": "artnelli-tg-3809-sale",
       "sourceId": 3809,
       "sourceDate": "2025-09-09",
@@ -5398,6 +5280,14 @@
     },
     {
       "sourceId": 3520,
+      "reason": "confirmed_by_shared_catalogue_publisher"
+    },
+    {
+      "sourceId": 3716,
+      "reason": "confirmed_by_shared_catalogue_publisher"
+    },
+    {
+      "sourceId": 3759,
       "reason": "confirmed_by_shared_catalogue_publisher"
     },
     {
