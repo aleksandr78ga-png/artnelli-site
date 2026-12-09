@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-05 12:59">
+<yml_catalog date="2026-12-09 06:53">
   <shop>
     <name>Leotards by Nelli</name>
     <company>Leotards by Nelli</company>
@@ -1468,6 +1468,24 @@
 Рост: 105-125 см
 Дуга тела: 102-112 см
 Подробности в исходном объявлении: https://t.me/nelli_leotards/1864/5917</description>
+      </offer>
+      <offer id="artnelli-5927" available="true">
+        <url>https://artnelli.com/telegram/?product=5927</url>
+        <price>55555</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://artnelli.com/feeds/vk-images/598f6ada3c82ce798fd5de97.jpg</picture>
+        <picture>https://artnelli.com/feeds/vk-images/856bb93474c2c5cc343f3848.jpg</picture>
+        <picture>https://artnelli.com/feeds/vk-images/486f1a7b9400da1c5b0b73d6.jpg</picture>
+        <name>Б/у — мастерской</name>
+        <vendor>Leotards by Nelli</vendor>
+        <description>мастерской
+Купальники б/у
+Обхват груди: 67 см
+Обхват талии: 56 см
+Обхват бёдер: 67 см
+Дуга тела: 123 см
+Подробности в исходном объявлении: https://t.me/nelli_leotards/1864/5927</description>
       </offer>
     </offers>
   </shop>

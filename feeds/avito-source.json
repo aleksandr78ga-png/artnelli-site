@@ -5251,6 +5251,59 @@
       "fingerprint": "9d85c268a2f57489fbbef0be1c6c1aab3193381a57d915823d20a8d02fcb6de1",
       "status": "ready_for_template",
       "blockers": []
+    },
+    {
+      "id": "artnelli-tg-5927-sale",
+      "sourceId": 5927,
+      "sourceDate": "2026-12-09",
+      "fields": {
+        "name": "мастерской",
+        "type": "leotard",
+        "condition": "used",
+        "offerKind": "sale",
+        "description": "Продаётся фиолетовый б/у купальник для художественной гимнастики. Работа нашей мастерской.\n\nРост: ориентир 140–150 см\n\nСшит по меркам:\nОГ 67 см (67–75 см)\nОТ 56 см (54–62 см)\nОБ 67 см (67–75 см)\nДуга тела 123 см (123–132 см)\n\nСтоимость 55.555 рублей \n\nСтразы: Австрия.\n📍 Купальник находится в Москве.\n\nПо всем вопросам обращайтесь:\nОльга\n📞 +7 903 711-70-72",
+        "height": "",
+        "specs": {
+          "chest": "67",
+          "waist": "56",
+          "hips": "67",
+          "girth": "123"
+        },
+        "price": {
+          "mode": "fixed",
+          "amount": 55555,
+          "currency": "RUB"
+        },
+        "photos": [
+          {
+            "url": "https://artnelli.com/assets/catalog/telegram-5927-01.jpg",
+            "sha256": "36a5527fe5ee3e64764b8b6ae0a24ac875b4835e4dd00290e2787938c2b5aaee"
+          },
+          {
+            "url": "https://artnelli.com/assets/catalog/telegram-5927-02.jpg",
+            "sha256": "6bf152a3503020ed794638768a38305599d089b6666f28f3f5366e3eca72b370"
+          },
+          {
+            "url": "https://artnelli.com/assets/catalog/telegram-5927-03.jpg",
+            "sha256": "11e779e5ce5b0a05fb54f119d7d04627da53fb166a2724848b2f7a7c69741a3c"
+          },
+          {
+            "url": "https://artnelli.com/assets/catalog/telegram-5927-04.jpg",
+            "sha256": "2293104aa542e74d14252d11d41260a92c9d93b8ab0a25c087543467926ccd29"
+          }
+        ],
+        "telegram": "https://t.me/nelli_leotards/1864/5927",
+        "telegramTopicId": 1864,
+        "observedMessageIds": [
+          5927,
+          5928,
+          5929,
+          5930
+        ]
+      },
+      "fingerprint": "78a8a61880a7ae57e6db04d7a48c37efa53d7a3c6cd851db47e3a88e151b12b7",
+      "status": "ready_for_template",
+      "blockers": []
     }
   ],
   "removals": [
@@ -6192,6 +6245,18 @@
     },
     {
       "sourceId": 5923,
+      "reason": "confirmed_by_shared_catalogue_publisher"
+    },
+    {
+      "sourceId": 5928,
+      "reason": "confirmed_by_shared_catalogue_publisher"
+    },
+    {
+      "sourceId": 5929,
+      "reason": "confirmed_by_shared_catalogue_publisher"
+    },
+    {
+      "sourceId": 5930,
       "reason": "confirmed_by_shared_catalogue_publisher"
     }
   ]
