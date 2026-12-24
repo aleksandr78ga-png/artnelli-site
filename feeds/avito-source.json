@@ -813,44 +813,6 @@
       ]
     },
     {
-      "id": "artnelli-tg-2233-sale",
-      "sourceId": 2233,
-      "sourceDate": "2024-10-10",
-      "fields": {
-        "name": "Oriental",
-        "type": "leotard",
-        "condition": "new",
-        "offerKind": "sale",
-        "description": "Продается ❤️\n 🌟 Новый 🌟 Купальник для Художественной Гимнастики «Oriental» ⠀\nРост 130-145 см\nОГ 60-69 см\nОТ 50-57 см\nОБ 60-69 см\nДуга тела 110-120 см\nСтоимость 74 800 рублей\n_______________________________________⠀\nSale ❤️\n 🌟 New 🌟 Leotard for rhythmic gymnastics\n“Восточный”\nFor height 130-145 cm\nChest 60-69 cm\nWaist 50-57 cm\nHips 60-69 cm\nGirth about 110-120\nPrice 900 $\n\n #АртМастерскаяНелли\n#leotardsByNelli\n#rg #rgkup #rgleotards #rgleotard #rgymnastics\n#купальникдляхудожественнойгимнастики\n#купальникидляхудожественнойгимнастики\n#купальникдлягимнастики #художественнаягимнастика",
-        "height": "130-145",
-        "specs": {
-          "chest": "60-69",
-          "waist": "50-57",
-          "hips": "60-69",
-          "girth": "110-120"
-        },
-        "price": {
-          "mode": "fixed",
-          "amount": 74800,
-          "currency": "RUB"
-        },
-        "photos": [
-          {
-            "url": "https://artnelli.com/assets/catalog/080-photo_104-10-10-2024_18-33-53.webp",
-            "sha256": "a75671347d4fd05e92376b0b0b59fede1177160719dec4a3d7bd3e527febc3a7"
-          }
-        ],
-        "telegram": "https://t.me/nelli_leotards/2233",
-        "telegramTopicId": 2,
-        "observedMessageIds": [
-          2233
-        ]
-      },
-      "fingerprint": "a84394969c7e9fe7b6f71505daccea318e393a0994acc6c66d94182bf2656a3c",
-      "status": "ready_for_template",
-      "blockers": []
-    },
-    {
       "id": "artnelli-tg-2347-sale",
       "sourceId": 2347,
       "sourceDate": "2024-10-25",
@@ -4891,144 +4853,6 @@
       "blockers": []
     },
     {
-      "id": "artnelli-tg-5726-rental",
-      "sourceId": 5726,
-      "sourceDate": "2026-09-22",
-      "fields": {
-        "name": "Танец огня",
-        "type": "leotard",
-        "condition": "rental",
-        "offerKind": "rental",
-        "description": "Аренда ❤️\n\nКупальник для художественной гимнастики «Танец огня» 🔥\n\nРост 116–130 см\nОГ 59–65 см\nОТ 50–56 см\nОБ 60–68 см\nДуга тела 108–116 см\n\nСтоимость аренды — 4 500 ₽\n\n 📍 Купальник в мастерской.\n 📞 +7 961 206-47-82",
-        "height": "116-130",
-        "specs": {
-          "chest": "59-65",
-          "waist": "50-56",
-          "hips": "60-68",
-          "girth": "108-116"
-        },
-        "price": {
-          "mode": "fixed",
-          "amount": 4500,
-          "currency": "RUB"
-        },
-        "photos": [
-          {
-            "url": "https://artnelli.com/assets/catalog/telegram-5726-01-497cfbabaa34.jpg",
-            "sha256": "afcbe39a3f23f606944f9dc922bcea9186cbfe4fefd8c2c7d38253d0e9a213ea"
-          },
-          {
-            "url": "https://artnelli.com/assets/catalog/telegram-5726-02-f85b2cd444a5.jpg",
-            "sha256": "bb10e808753c3229db43058acb1b1ac7789693a6d6dfa375d09ecd8c192f5a8f"
-          },
-          {
-            "url": "https://artnelli.com/assets/catalog/telegram-5726-03-b83c9202ed21.jpg",
-            "sha256": "3809134ab8cff3e5bd5f6bbc2093de6ac643636a960a7a8e914fcf1953976c8b"
-          },
-          {
-            "url": "https://artnelli.com/assets/catalog/telegram-5726-04-5ab16971e197.jpg",
-            "sha256": "81011e2d8ddb4adb3b8eb3bc27a23f95b5232c9f7a4b6a93b453ba99297915df"
-          },
-          {
-            "url": "https://artnelli.com/assets/catalog/telegram-5726-05-ff6f4a052334.jpg",
-            "sha256": "4614fb7cfcc69d170d4158c0da08694ab1da3758dd981a125ed5996b84cba755"
-          },
-          {
-            "url": "https://artnelli.com/assets/catalog/telegram-5726-06-87e10bf480da.jpg",
-            "sha256": "b3e85f22a4209b4965b38bf04506206f453741640754eb54d632e1b77e6ac21b"
-          },
-          {
-            "url": "https://artnelli.com/assets/catalog/telegram-5726-07-95f9b86ca124.jpg",
-            "sha256": "a8c9bc908c6713efc917e077c6f417c51210bb225f15949675a07b3e0b3c2c4d"
-          }
-        ],
-        "telegram": "https://t.me/nelli_leotards/5726",
-        "telegramTopicId": 1865,
-        "observedMessageIds": [
-          5726,
-          5727,
-          5728,
-          5729,
-          5730,
-          5731,
-          5732
-        ]
-      },
-      "fingerprint": "88cf8354e0ae112bb88da2c97c928ba62842ece8abae775bcae083b6c5499a48",
-      "status": "needs_review",
-      "blockers": [
-        "rental_format_and_period_not_verified"
-      ]
-    },
-    {
-      "id": "artnelli-tg-5733-sale",
-      "sourceId": 5733,
-      "sourceDate": "2026-09-22",
-      "fields": {
-        "name": "Танец огня",
-        "type": "leotard",
-        "condition": "used",
-        "offerKind": "sale",
-        "description": "Продаётся б/у (аренда) купальник для художественной гимнастики «Танец огня» 🔥\n\nРост 116–130 см\nОГ 59–65 см\nОТ 50–56 см\nОБ 60–68 см\nДуга тела 108–116 см\n\nСтоимость — 39 000 ₽\n\n 📍 Купальник в мастерской.\n 📞 +7 961 206-47-82",
-        "height": "116-130",
-        "specs": {
-          "chest": "59-65",
-          "waist": "50-56",
-          "hips": "60-68",
-          "girth": "108-116"
-        },
-        "price": {
-          "mode": "fixed",
-          "amount": 39000,
-          "currency": "RUB"
-        },
-        "photos": [
-          {
-            "url": "https://artnelli.com/assets/catalog/telegram-5733-01.jpg",
-            "sha256": "afcbe39a3f23f606944f9dc922bcea9186cbfe4fefd8c2c7d38253d0e9a213ea"
-          },
-          {
-            "url": "https://artnelli.com/assets/catalog/telegram-5733-02.jpg",
-            "sha256": "bb10e808753c3229db43058acb1b1ac7789693a6d6dfa375d09ecd8c192f5a8f"
-          },
-          {
-            "url": "https://artnelli.com/assets/catalog/telegram-5733-03.jpg",
-            "sha256": "4614fb7cfcc69d170d4158c0da08694ab1da3758dd981a125ed5996b84cba755"
-          },
-          {
-            "url": "https://artnelli.com/assets/catalog/telegram-5733-04.jpg",
-            "sha256": "81011e2d8ddb4adb3b8eb3bc27a23f95b5232c9f7a4b6a93b453ba99297915df"
-          },
-          {
-            "url": "https://artnelli.com/assets/catalog/telegram-5733-05.jpg",
-            "sha256": "3809134ab8cff3e5bd5f6bbc2093de6ac643636a960a7a8e914fcf1953976c8b"
-          },
-          {
-            "url": "https://artnelli.com/assets/catalog/telegram-5733-06.jpg",
-            "sha256": "b3e85f22a4209b4965b38bf04506206f453741640754eb54d632e1b77e6ac21b"
-          },
-          {
-            "url": "https://artnelli.com/assets/catalog/telegram-5733-07.jpg",
-            "sha256": "a8c9bc908c6713efc917e077c6f417c51210bb225f15949675a07b3e0b3c2c4d"
-          }
-        ],
-        "telegram": "https://t.me/nelli_leotards/5733",
-        "telegramTopicId": 1864,
-        "observedMessageIds": [
-          5733,
-          5734,
-          5735,
-          5736,
-          5737,
-          5738,
-          5739
-        ]
-      },
-      "fingerprint": "3b968d3a3ebe4d32713d7bbba413bfbc6be4ed03005da0363f6c7c36e85578c4",
-      "status": "ready_for_template",
-      "blockers": []
-    },
-    {
       "id": "artnelli-tg-5745-sale",
       "sourceId": 5745,
       "sourceDate": "2026-09-24",
@@ -5317,6 +5141,10 @@
     },
     {
       "sourceId": 1897,
+      "reason": "confirmed_by_shared_catalogue_publisher"
+    },
+    {
+      "sourceId": 2233,
       "reason": "confirmed_by_shared_catalogue_publisher"
     },
     {
@@ -5916,6 +5744,10 @@
       "reason": "confirmed_by_shared_catalogue_publisher"
     },
     {
+      "sourceId": 5726,
+      "reason": "confirmed_by_shared_catalogue_publisher"
+    },
+    {
       "sourceId": 5727,
       "reason": "confirmed_by_shared_catalogue_publisher"
     },
@@ -5937,6 +5769,10 @@
     },
     {
       "sourceId": 5732,
+      "reason": "confirmed_by_shared_catalogue_publisher"
+    },
+    {
+      "sourceId": 5733,
       "reason": "confirmed_by_shared_catalogue_publisher"
     },
     {

@@ -2,8 +2,8 @@
   "scope": "source_export_only",
   "vk_sync_configured": false,
   "do_not_delete_missing_products": true,
-  "source_count": 86,
-  "offer_count": 66,
+  "source_count": 83,
+  "offer_count": 63,
   "price_on_request_count": 16,
   "offer_variants_require_mapping_count": 1,
   "skipped": [
@@ -160,16 +160,6 @@
       "reason": "ValueError: image_dimensions"
     },
     {
-      "id": 5726,
-      "image": "assets/catalog/telegram-5726-02-f85b2cd444a5.jpg",
-      "reason": "ValueError: image_dimensions"
-    },
-    {
-      "id": 5733,
-      "image": "assets/catalog/telegram-5733-02.jpg",
-      "reason": "ValueError: image_dimensions"
-    },
-    {
       "id": 5745,
       "image": "assets/catalog/telegram-5745-02.jpg",
       "reason": "ValueError: image_dimensions"
@@ -195,6 +185,6 @@
       "reason": "ValueError: image_dimensions"
     }
   ],
-  "fingerprint": "550a27dea83167324c8f5a21e33557b09a0d6638c50f08a6b971bdc968a1546e",
-  "generated_at": "2026-12-09T06:53:09+00:00"
+  "fingerprint": "aaed6b5f712a90d8444e2125847f9a4c695514c9d33a1fbbd7fe6079cff3f440",
+  "generated_at": "2026-12-24T11:56:58+00:00"
 }
