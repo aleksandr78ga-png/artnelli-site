@@ -109,60 +109,6 @@
       "blockers": []
     },
     {
-      "id": "artnelli-tg-60-sale",
-      "sourceId": 60,
-      "sourceDate": "2023-09-12",
-      "fields": {
-        "name": "Монохром",
-        "type": "leotard",
-        "condition": "new",
-        "offerKind": "sale",
-        "description": "Купальник для художественной гимнастки «Монохром» 🖤 🤍\nРост 130-145 см\nОГ 65-76 см\nОТ 55-65 см\nОБ 68-78 см\nДуга тела 119-127 см\nСтоимость 41 900 рублей",
-        "height": "130-145",
-        "specs": {
-          "chest": "65-76",
-          "waist": "55-65",
-          "hips": "68-78",
-          "girth": "119-127"
-        },
-        "price": {
-          "mode": "fixed",
-          "amount": 41900,
-          "currency": "RUB"
-        },
-        "photos": [
-          {
-            "url": "https://artnelli.com/assets/catalog/001-photo_1-11-09-2023_23-32-45.webp",
-            "sha256": "1df25dd0b8c7ffe420814c28f300e6df410eaa22cef0f98e224f270eb874675b"
-          },
-          {
-            "url": "https://artnelli.com/assets/catalog/008-photo_10-12-09-2023_22-25-23.webp",
-            "sha256": "3723850ecf2cc0f99850ff934386d43e3a00e3b243d6815acb1c12b9fc4a2af5"
-          },
-          {
-            "url": "https://artnelli.com/assets/catalog/009-photo_11-12-09-2023_22-25-23.webp",
-            "sha256": "3da0975e326b3b8533b4994b27e1ff02eafd680386a536574f5e47afd8afa9ee"
-          },
-          {
-            "url": "https://artnelli.com/assets/catalog/004-photo_4-11-09-2023_23-32-45.webp",
-            "sha256": "6bc2450dd43f1aba1857cf6bcf48694d142866884732f226a18ec27531e91645"
-          },
-          {
-            "url": "https://artnelli.com/assets/catalog/002-photo_2-11-09-2023_23-32-45.webp",
-            "sha256": "8a1b695282c6da5044155fc6a29c78c2b4cb0e5fa629de2be10202b7d69dffff"
-          }
-        ],
-        "telegram": "https://t.me/nelli_leotards/60",
-        "telegramTopicId": 14,
-        "observedMessageIds": [
-          60
-        ]
-      },
-      "fingerprint": "0d4c62c1b420b4d387efdfd9c4a158ab4842c908c9a3ee57059290e4327493b0",
-      "status": "ready_for_template",
-      "blockers": []
-    },
-    {
       "id": "artnelli-tg-66-sale",
       "sourceId": 66,
       "sourceDate": "2023-09-12",
@@ -5131,6 +5077,10 @@
     }
   ],
   "removals": [
+    {
+      "sourceId": 60,
+      "reason": "confirmed_by_shared_catalogue_publisher"
+    },
     {
       "sourceId": 922,
       "reason": "confirmed_by_shared_catalogue_publisher"
