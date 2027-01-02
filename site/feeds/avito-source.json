@@ -5074,6 +5074,84 @@
       "fingerprint": "78a8a61880a7ae57e6db04d7a48c37efa53d7a3c6cd851db47e3a88e151b12b7",
       "status": "ready_for_template",
       "blockers": []
+    },
+    {
+      "id": "artnelli-tg-5948-sale",
+      "sourceId": 5948,
+      "sourceDate": "2027-01-02",
+      "fields": {
+        "name": "гимнастики",
+        "type": "leotard",
+        "condition": "used",
+        "offerKind": "sale",
+        "description": "Продаётся красно-чёрный б/у купальник для художественной гимнастики.\nРабота нашей мастерской.\n\nРост: ориентир 154 см.\n\nСшит по меркам:\nОГ 75 см\nОТ 61 см\nОБ 75 см\nДуга тела 130 см\nОбхват руки 22 см\nДлина рукава 57 см\n\nСтоимость 55.555 рублей.\n\nСтразы: Австрия.\n📍 Купальник находится в Москве.\n\nПо всем вопросам обращайтесь:\nОльга\n📞 +7 903 711-70-72",
+        "height": "",
+        "specs": {
+          "chest": "75",
+          "waist": "61",
+          "hips": "75",
+          "girth": "130"
+        },
+        "price": {
+          "mode": "fixed",
+          "amount": 55555,
+          "currency": "RUB"
+        },
+        "photos": [
+          {
+            "url": "https://artnelli.com/assets/catalog/telegram-5948-01.jpg",
+            "sha256": "146dbb2d0b2da9d7445fa954c15316f18f23a5f0270f0ff73b1bcefcf00532ae"
+          },
+          {
+            "url": "https://artnelli.com/assets/catalog/telegram-5948-02.jpg",
+            "sha256": "2160a5daf45351c51b6f7990dd967078d74f7d8308cff3c97e4e6d1eca2d94fc"
+          },
+          {
+            "url": "https://artnelli.com/assets/catalog/telegram-5948-03.jpg",
+            "sha256": "0c10f1444893479ae9d3a8d9b0c29c64bc60013ea19d6acc2227b0ee2cff074f"
+          },
+          {
+            "url": "https://artnelli.com/assets/catalog/telegram-5948-04.jpg",
+            "sha256": "fedaae29cbe8267691895d242dc02138b5d9de509db7dd86bacab38e2b554f54"
+          },
+          {
+            "url": "https://artnelli.com/assets/catalog/telegram-5948-05.jpg",
+            "sha256": "e502114d9160c151821bc2d6665a209c4244bda053782e3b4c19846e3d67006b"
+          },
+          {
+            "url": "https://artnelli.com/assets/catalog/telegram-5948-06.jpg",
+            "sha256": "e10b83b67801b823a47c35789407974bfb4dab81b370e36aa6a6a16924599841"
+          },
+          {
+            "url": "https://artnelli.com/assets/catalog/telegram-5948-07.jpg",
+            "sha256": "c80ef24870bbb869c9d8128bf16371cef0295e859e21b0a3fd41bd6dac907165"
+          },
+          {
+            "url": "https://artnelli.com/assets/catalog/telegram-5948-08.jpg",
+            "sha256": "d6e865bb57baf240e993cf395ff4283cafbdbe9af5c3fb246461f6bd15018ae4"
+          },
+          {
+            "url": "https://artnelli.com/assets/catalog/telegram-5948-09.jpg",
+            "sha256": "0560834966539c0a8eb6404a548c0b8c4d680052abe22299b6a3c267e7526aa0"
+          }
+        ],
+        "telegram": "https://t.me/nelli_leotards/1864/5948",
+        "telegramTopicId": 1864,
+        "observedMessageIds": [
+          5948,
+          5949,
+          5950,
+          5951,
+          5952,
+          5953,
+          5954,
+          5955,
+          5956
+        ]
+      },
+      "fingerprint": "1c2547de2dd1de0e57ac0a6957c4a939663b4003533bd0a1ebadae7c9e7604c7",
+      "status": "ready_for_template",
+      "blockers": []
     }
   ],
   "removals": [
@@ -6043,6 +6121,38 @@
     },
     {
       "sourceId": 5930,
+      "reason": "confirmed_by_shared_catalogue_publisher"
+    },
+    {
+      "sourceId": 5949,
+      "reason": "confirmed_by_shared_catalogue_publisher"
+    },
+    {
+      "sourceId": 5950,
+      "reason": "confirmed_by_shared_catalogue_publisher"
+    },
+    {
+      "sourceId": 5951,
+      "reason": "confirmed_by_shared_catalogue_publisher"
+    },
+    {
+      "sourceId": 5952,
+      "reason": "confirmed_by_shared_catalogue_publisher"
+    },
+    {
+      "sourceId": 5953,
+      "reason": "confirmed_by_shared_catalogue_publisher"
+    },
+    {
+      "sourceId": 5954,
+      "reason": "confirmed_by_shared_catalogue_publisher"
+    },
+    {
+      "sourceId": 5955,
+      "reason": "confirmed_by_shared_catalogue_publisher"
+    },
+    {
+      "sourceId": 5956,
       "reason": "confirmed_by_shared_catalogue_publisher"
     }
   ]
